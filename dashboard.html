@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة Rabbit Hole</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/dash.css">
+</head>
+<body>
+
+<section class="gate" id="gate" hidden>
+  <form class="gate-card" id="gateForm">
+    <p class="logo">Rabbit Hole</p>
+    <h1>دخول الفريق</h1>
+    <label class="field"><span>البريد</span><input type="email" name="email" autocomplete="username" required dir="ltr"></label>
+    <label class="field"><span>كلمة المرور</span><input type="password" name="pass" autocomplete="current-password" required dir="ltr"></label>
+    <p class="err" id="gateErr" role="alert"></p>
+    <button class="btn">دخول</button>
+  </form>
+</section>
+
+<div class="app" id="app" hidden>
+  <header class="bar">
+    <div class="who"><p class="logo">Rabbit Hole</p><span class="live"><i></i>مباشر</span></div>
+    <p class="clock" id="clock"></p>
+    <nav class="tabs" aria-label="أقسام اللوحة">
+      <a href="#orders" class="on">الطلبات</a>
+      <a href="#products">المنتجات</a>
+      <a href="index.html">المتجر</a>
+    </nav>
+  </header>
+
+  <p class="demo" id="demoBar" hidden>وضع تجريبي: الطلبات محفوظة في المتصفح ده بس. لما إعدادات Firebase تتحط في config.js، الطلبات توصل من أي جهاز.</p>
+
+  <main class="main">
+    <section class="kpis" aria-label="أرقام اليوم">
+      <div class="kpi"><span>طلبات اليوم</span><b id="kOrders">0</b></div>
+      <div class="kpi"><span>مبيعات اليوم</span><b id="kSales">0</b></div>
+      <div class="kpi"><span>في المطبخ دلوقتي</span><b id="kKitchen">0</b></div>
+      <div class="kpi"><span>بانتظار الدفع</span><b id="kPay">0</b></div>
+    </section>
+
+    <section class="drop" aria-labelledby="dropTitle">
+      <div>
+        <h2 id="dropTitle">مجموعة 2027</h2>
+        <p class="sub" id="dropCount"></p>
+      </div>
+      <div class="bars" id="dropBars"></div>
+    </section>
+
+    <section id="orders" class="orders" aria-labelledby="ordersTitle">
+      <div class="sec-top">
+        <h2 id="ordersTitle">الطلبات</h2>
+        <div class="tools">
+          <label class="search"><span class="sr">ابحث في الطلبات</span><input id="q" type="search" placeholder="ابحث برقم الطلب أو الاسم أو الجوال"></label>
+          <select id="dayFilter" aria-label="اليوم"><option value="today">النهارده</option><option value="all">كل الأيام</option></select>
+        </div>
+      </div>
+      <div class="board" id="board"></div>
+    </section>
+
+    <section id="products" class="products" aria-labelledby="prodTitle">
+      <div class="sec-top"><h2 id="prodTitle">المنتجات</h2><p class="sub">أي تعديل هنا يظهر في المتجر على طول.</p></div>
+      <div class="table-wrap">
+        <table class="ptable">
+          <thead><tr><th>المنتج</th><th>السعر (ر.س)</th><th>الحالة</th><th>اتباع منه</th></tr></thead>
+          <tbody id="prodRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="omTitle" hidden>
+  <div class="modal-card">
+    <button class="x" id="omClose" aria-label="إغلاق">×</button>
+    <div id="omBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/dash.js"></script>
+</body>
+</html>

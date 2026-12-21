@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function isStaff() { return request.auth != null && exists(/databases/$(db)/documents/admins/$(request.auth.uid)); }
+
+    // Customers sign in with their phone; each one creates and reads only their own orders.
+    match /orders/{id} {
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'new'
+        && request.resource.data.payment in ['awaiting', 'pending'];
+      allow read: if isStaff() || (request.auth != null && resource.data.uid == request.auth.uid);
+      allow update: if isStaff();
+      allow delete: if false;
+    }
+
+    // Prices and sold-out flags: anyone can read, staff can change.
+    match /settings/catalog {
+      allow read: if true;
+      allow write: if isStaff();
+    }
+
+    // Staff list is managed from the Firebase console only.
+    match /admins/{uid} { allow read, write: if false; }
+  }
+}

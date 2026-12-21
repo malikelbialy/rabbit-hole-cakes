@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rabbit Hole · كيكات وحفلات</title>
+<meta name="description" content="كيكات وحفلات في الرياض. اطلب كيكتك واختر تصميمك، ومجموعة 2027 متوفرة الآن.">
+<meta name="theme-color" content="#5c0c2d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<div id="intro" class="intro" aria-hidden="true">
+  <div class="intro-hole"></div>
+  <svg class="intro-rabbit" viewBox="0 0 80 110" aria-hidden="true">
+    <path d="M28 52c-6-14-8-36-2-46 5-7 11 6 11 20 0 9-1 18-3 26M52 52c6-14 8-36 2-46-5-7-11 6-11 20 0 9 1 18 3 26" />
+    <ellipse cx="40" cy="74" rx="24" ry="22" />
+    <circle cx="32" cy="70" r="2.6" class="eye"/><circle cx="48" cy="70" r="2.6" class="eye"/>
+    <path d="M37 80q3 3 6 0" class="mouth"/>
+  </svg>
+  <p class="intro-word">Rabbit Hole</p>
+</div>
+
+<a class="skip" href="#main">تخطّى للمحتوى</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#main" aria-label="Rabbit Hole، الصفحة الرئيسية">
+    <span class="brand-en">Rabbit Hole</span>
+    <span class="brand-ar">كيكات وحفلات</span>
+  </a>
+  <nav class="nav" aria-label="أقسام المتجر">
+    <a href="#ny">مجموعة 2027</a>
+    <a href="#cakes">الكيكات</a>
+    <a href="#design">صمّم كيكتك</a>
+    <a href="#addons">الإضافات</a>
+  </nav>
+  <button class="acct-btn" id="acctBtn" aria-controls="acct">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7"/></svg>
+    <span id="acctLabel">دخول</span>
+  </button>
+  <button class="cart-btn" id="cartBtn" aria-label="السلة" aria-controls="drawer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+    <span class="cart-count" id="cartCount">0</span>
+  </button>
+</header>
+
+<div class="fall" aria-hidden="true"><span class="fall-track"></span><span class="fall-dot" id="fallDot"></span></div>
+
+<main id="main">
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker reveal">الرياض · طازجة كل يوم</p>
+    <h1 class="reveal">نصنع السعادة<br>بكل قطعة كيك</h1>
+    <p class="lead reveal">طب وتخيّر الشكل اللي تبيه، وحنا ننفّذه وفي نفس اليوم.</p>
+    <div class="cta reveal">
+      <a class="btn btn-gold" href="#ny">اطلب كيكة 2027</a>
+      <a class="btn btn-line" href="#design">صمّم كيكتك</a>
+    </div>
+    <div class="count reveal" id="countdown" aria-live="off">
+      <p class="count-label" id="countLabel">باقي على 2027</p>
+      <div class="count-row">
+        <span><b id="cd-d">00</b>يوم</span>
+        <span><b id="cd-h">00</b>ساعة</span>
+        <span><b id="cd-m">00</b>دقيقة</span>
+        <span><b id="cd-s">00</b>ثانية</span>
+      </div>
+    </div>
+  </div>
+  <figure class="hero-art">
+    <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
+      <defs><path id="circ" d="M200 200m-182 0a182 182 0 1 1 364 0a182 182 0 1 1-364 0"/></defs>
+      <text><textPath href="#circ">Cakes and Celebrations · كيكات وحفلات · Cakes and Celebrations · كيكات وحفلات ·</textPath></text>
+    </svg>
+    <div class="hole" id="heroHole">
+      <img src="assets/img/clock-cake.webp" alt="كيكة ساعة النيو يير بلون أبيض وفيونكة عنابي ورقم 2027 ذهبي" width="402" height="361">
+    </div>
+    <figcaption>كيكة ساعة النيو يير · <b>149 ر.س</b></figcaption>
+  </figure>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-in">
+    <span>كيكة ساعة النيو يير</span><i></i><span>نيو تشابتر كيك</span><i></i><span>كوكيز العد التنازلي</span><i></i><span>كيكة الأرقام</span><i></i><span>كيكة الأبجورة</span><i></i><span>كيكة توت العيد</span><i></i>
+    <span>كيكة ساعة النيو يير</span><i></i><span>نيو تشابتر كيك</span><i></i><span>كوكيز العد التنازلي</span><i></i><span>كيكة الأرقام</span><i></i><span>كيكة الأبجورة</span><i></i><span>كيكة توت العيد</span><i></i>
+  </div>
+</div>
+
+<section class="ny" id="ny">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>مجموعة 2027</h2>
+      <p>كيكات وكوكيز لليلة آخر السنة، متوفرة لفترة محدودة.</p>
+    </div>
+    <article class="feature reveal" id="feature"></article>
+    <div class="rail-head">
+      <h3>من نفس المجموعة</h3>
+      <div class="rail-nav">
+        <button class="round" data-rail="1" aria-label="السابق">‹</button>
+        <button class="round" data-rail="-1" aria-label="التالي">›</button>
+      </div>
+    </div>
+    <div class="rail" id="nyRail" tabindex="0" aria-label="منتجات مجموعة 2027"></div>
+  </div>
+</section>
+
+<section class="cakes" id="cakes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>كيكات لكل يوم</h2>
+      <p>اختار الحشوة، واكتب رسالتك، واحنا نجهّزها.</p>
+    </div>
+    <div class="cake-list" id="cakeList"></div>
+  </div>
+</section>
+
+<section class="design" id="design">
+  <div class="wrap design-grid">
+    <div class="design-copy reveal">
+      <h2>صمّم كيكتك</h2>
+      <p>ارفع صورة التصميم اللي في بالك، واختار المناسبة والمقاس والحشوة، واكتب الكلام اللي يطلع على الكيكة.</p>
+      <div class="preview" aria-hidden="true">
+        <svg viewBox="0 0 320 240" id="cakeSvg">
+          <ellipse cx="160" cy="214" rx="132" ry="14" class="board"/>
+          <path d="M60 120v80c0 10 45 18 100 18s100-8 100-18v-80" class="layer" id="cakeBody"/>
+          <ellipse cx="160" cy="120" rx="100" ry="22" class="top"/>
+          <path d="M60 150c20 10 50 14 100 14s80-4 100-14" class="fill-line" id="fillLine"/>
+          <text x="160" y="126" text-anchor="middle" class="msg" id="cakeMsg">سنة حلوة</text>
+          <path d="M150 98v-22M170 98v-22" class="candle"/>
+          <path d="M150 72q-4-6 0-10q4 4 0 10M170 72q-4-6 0-10q4 4 0 10" class="flame"/>
+        </svg>
+      </div>
+    </div>
+    <form class="builder reveal" id="builder" novalidate>
+      <fieldset>
+        <legend>المناسبة</legend>
+        <div class="chips" id="occasionChips"></div>
+      </fieldset>
+      <fieldset>
+        <legend>المقاس</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="size" value="5 انش" checked><span>5 انش · 3 إلى 5 أشخاص</span></label>
+          <label class="chip"><input type="radio" name="size" value="6 انش"><span>6 انش</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>الحشوة</legend>
+        <div class="chips" id="fillingChips"></div>
+      </fieldset>
+      <label class="field">
+        <span>الكتابة على الكيكة <small id="wordCount">0 / 3 كلمات</small></span>
+        <input id="msgInput" name="message" maxlength="40" placeholder="مثلاً: مبروك التخرج" autocomplete="off">
+      </label>
+      <div class="two">
+        <label class="field"><span>تاريخ الاستلام</span><input type="date" id="designDate" name="date" required></label>
+        <div class="field file" id="dropZone">
+          <span>صورة التصميم</span>
+          <input type="file" id="designFile" accept="image/*,.heic,.heif,.webp,.avif,.bmp,.tif,.tiff,.gif,.svg" class="sr-only" tabindex="-1" aria-hidden="true">
+          <button type="button" class="file-btn" id="fileName">ارفع صورة، أو اسحبها هنا، أو الصقها Ctrl+V</button>
+        </div>
+      </div>
+      <div class="ref-wrap" id="refWrap" hidden><img id="refPreview" class="ref" alt="الصورة اللي اخترتها كمرجع للتصميم"><span class="ref-note" id="refNote" hidden></span><button type="button" class="link" id="removeRef">شيل الصورة</button></div>
+      <p class="form-error" id="designError" role="alert"></p>
+      <button class="btn btn-gold wide" type="submit">أضف التصميم للسلة</button>
+      <p class="hint">السعر النهائي للتصميم الخاص يتأكد معاك بعد ما الفريق يشوف الصورة.</p>
+    </form>
+  </div>
+</section>
+
+<section class="addons" id="addons">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>اجعلها مميزة للغاية</h2>
+      <p>كل إضافة بـ 15 ر.س، وتوصل مع الكيكة.</p>
+    </div>
+    <div class="addon-row" id="addonRow"></div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap promise-grid">
+    <p class="big reveal"><b>+5,000</b> عميل احتفلوا معنا</p>
+    <ul class="promise-list">
+      <li class="reveal"><b>تصميمك أنت.</b> ارفع الصورة، وحنا نحوّلها لكيكة.</li>
+      <li class="reveal"><b>أعياد الميلاد.</b> كيكات مصممة بعناية تفرّح الكل.</li>
+      <li class="reveal"><b>الزواج والذكرى.</b> كيكات للمناسبات الكبيرة والصغيرة.</li>
+      <li class="reveal"><b>إصدار محدود.</b> تصاميم حصرية لفترة قصيرة بس.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="apps">
+  <div class="wrap apps-in reveal">
+    <h2>الطلب أسهل من الجوال</h2>
+    <div class="cta">
+      <a class="btn btn-gold" href="https://apps.apple.com/in/app/rabbithole-cakes/id6471412385" target="_blank" rel="noopener">App Store</a>
+      <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=com.si.rabbitholesa.client" target="_blank" rel="noopener">Google Play</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand-en">Rabbit Hole</p>
+      <p>يُضفي هذا المكان البهجة على كل احتفال بفضل الكعكات الفاخرة المصنوعة طازجة يومياً في الرياض.</p>
+    </div>
+    <div>
+      <p class="foot-h">تواصل</p>
+      <a href="https://wa.me/966537775020" target="_blank" rel="noopener">خدمة العملاء على واتساب</a>
+      <a href="https://wa.me/message/PXYHTWSCPK3PA1" target="_blank" rel="noopener">طلبات الشركات</a>
+      <a href="dashboard.html">لوحة الفريق</a>
+    </div>
+    <div>
+      <p class="foot-h">طرق الدفع</p>
+      <p>مدى · Apple Pay · Visa · Mastercard</p>
+    </div>
+  </div>
+  <p class="demo-note">نسخة تجريبية للعرض. الأسعار والصور من متجر Rabbit Hole الحالي، والدفع غير مفعّل.</p>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="السلة وإتمام الطلب" aria-hidden="true" tabindex="-1">
+  <div class="drawer-head">
+    <h2 id="drawerTitle">سلتك</h2>
+    <button class="round" id="closeDrawer" aria-label="إغلاق">×</button>
+  </div>
+  <ol class="steps" id="steps"><li class="on">السلة</li><li>البيانات</li><li>الدفع</li></ol>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+
+<div class="modal" id="acct" role="dialog" aria-modal="true" aria-labelledby="acctTitle" hidden>
+  <div class="modal-card">
+    <button class="round modal-x" id="closeAcct" aria-label="إغلاق">×</button>
+    <h2 id="acctTitle">حسابي</h2>
+    <div id="acctBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/payments.js"></script>
+<script src="assets/js/store.js"></script>
+</body>
+</html>
